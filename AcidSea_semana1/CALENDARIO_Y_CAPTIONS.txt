@@ -1,0 +1,63 @@
+ACID SEA · SEMANA 1 (30 nov - 6 dic) · QUÉ PUBLICAR Y CUÁNDO
+================================================================
+
+LUNES 30 · 19:30
+  Feed: Reel  -> reels/reel1_your_office_this_winter.mp4
+  Caption:
+    The commute is a paddle out. The dress code is a wetsuit.
+    Surf camps are hiring for the season right now. New roles every week, link in bio.
+    Tag the friend who needs this office.
+    #surfjobs #surfcamp #seasonalwork
+  Story: stories/01_lunes_encuesta.png
+    -> Sticker de ENCUESTA debajo de "VOTE": Portugal / Bali
+
+MARTES 1 · 8:00
+  Feed: Post -> feed/11_post_surf_jobs_this_week.png
+  (Antes de publicar: comprobar en acid-sea.com que las 5 ofertas siguen abiertas)
+  Caption:
+    Fresh surf jobs this week: Costa Rica, Ecuador, Portugal and the Bahamas.
+    Full details and one-click apply at acid-sea.com (link in bio). Free for candidates.
+    New list every Tuesday. Follow so you don't miss the next one.
+    #surfjobs #seasonalwork #surfcamp
+  Story: stories/02_martes_ofertas.png
+    -> Sticker de ENLACE debajo de "TAP THE LINK": https://acid-sea.com
+
+MIÉRCOLES 2
+  Story: stories/03_miercoles_preguntas.png
+    -> Sticker de PREGUNTAS debajo de "ASK"
+
+JUEVES 3 · 19:30
+  Feed: Carrusel (5 imágenes, en orden) -> feed/01 a 05_carrusel1_*.png
+  Caption:
+    Want to teach surfing? The ISA Level 1 is where you start, not where you stop.
+    Go further with your national federation, surf well enough to back up your title, learn to communicate, and get your first season in a surf camp.
+    Save this for when you're planning your next season.
+    #surfinstructor #surfcoach #surfjobs
+
+  Story: compartir el carrusel con el texto "Save this for your next season"
+
+VIERNES 4
+  Story: responder 2-3 preguntas del miércoles
+
+SÁBADO 5 · 10:00
+  Feed: Reel -> reels/reel2_start_in_a_surf_camp.mp4
+  Caption:
+    Want to work in surf? Start in a surf camp.
+    Chefs, vibe hosts, drivers, content creators, camp managers. You meet people from everywhere, you build community and you surf. A lot.
+    Which one is you? Tell us below.
+    #surfcamp #surfjobs #workandtravel
+  Story: stories/04_sabado_quiz.png
+    -> Sticker de QUIZ debajo de "PICK ONE": Head chef / Vibe host / Instructor / Content creator
+
+DOMINGO 6
+  Story: stories/05_domingo_perfil.png
+    -> Sticker de ENLACE debajo de "LINK": https://acid-sea.com
+
+SEMANA 2 (ya diseñado): Carrusel 2 -> feed/06 a 10_carrusel2_*.png
+  Caption:
+    The easiest way into the surf industry is a surf camp.
+    Kitchen, camp, water and camera: 12 jobs camps hire for every season. Swipe to find yours.
+    Send this to the friend who keeps saying "one more season".
+    #surfcamp #surfjobs #seasonalwork
+
+TODOS LOS DÍAS: 20 minutos de interacción (ver el Playbook de Instagram).
